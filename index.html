@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NOCTURNE 是一座为夜晚开放的数字艺术档案馆。"
+    />
+    <title>NOCTURNE — 数字夜行档案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Syne:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Nocturne 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>NOCTURNE</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#exhibitions">展览</a>
+        <a href="#archive">档案</a>
+        <a href="#about">关于</a>
+      </nav>
+      <a class="index-link" href="#archive">
+        <span>打开索引</span>
+        <span class="arrow">↗</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="live-dot"></span>
+            <span>数字艺术档案 / 上海 · 01:24</span>
+          </div>
+          <h1 class="reveal">
+            为夜晚<br />
+            <span class="outline">保存灵感。</span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p>
+              一座只在入夜后显现的数字档案馆。收藏那些介于算法、艺术与感知之间，
+              尚未被命名的作品。
+            </p>
+            <a class="round-button" href="#exhibitions" aria-label="进入本期展览">
+              <span>进入展览</span>
+              <span>↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit-ring orbit-ring-outer"></div>
+          <div class="orbit-ring orbit-ring-inner"></div>
+          <div class="orbit-axis"></div>
+          <div class="orbit-core">
+            <div class="core-glow"></div>
+          </div>
+          <div class="orbit-label orbit-label-a">N 31°13′</div>
+          <div class="orbit-label orbit-label-b">E 121°28′</div>
+        </div>
+
+        <div class="hero-meta reveal">
+          <span>第 07 期</span>
+          <span>2026.06—08</span>
+          <span>向下探索</span>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="档案动态">
+        <div class="marquee">
+          <div class="marquee-track">
+            <span>GENERATIVE MATTER</span><i></i>
+            <span>SYNTHETIC MEMORY</span><i></i>
+            <span>POST-HUMAN RITUAL</span><i></i>
+            <span>MACHINE DREAMS</span><i></i>
+            <span>GENERATIVE MATTER</span><i></i>
+            <span>SYNTHETIC MEMORY</span><i></i>
+            <span>POST-HUMAN RITUAL</span><i></i>
+            <span>MACHINE DREAMS</span><i></i>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section-pad" id="about">
+        <div class="section-tag reveal">01 / 本期命题</div>
+        <div class="intro-layout">
+          <h2 class="reveal">
+            当机器开始做梦，<br />
+            <span>谁负责记住它们？</span>
+          </h2>
+          <div class="intro-aside reveal">
+            <p>
+              本期收录 16 位创作者的实验作品：从生成影像、数字雕塑，到被实时数据改变的声音现场。
+              我们不解释未来，只保存它留下的微光。
+            </p>
+            <div class="stat-row">
+              <div><strong data-count="16">00</strong><span>位创作者</span></div>
+              <div><strong data-count="28">00</strong><span>件作品</span></div>
+              <div><strong data-count="11">00</strong><span>座城市</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="exhibitions section-pad" id="exhibitions">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-tag">02 / 正在展出</div>
+            <h2>信号仍在发生</h2>
+          </div>
+          <span class="tiny-note">实时档案 / 每周四更新</span>
+        </div>
+
+        <div class="bento-grid">
+          <article class="work-card work-card-large reveal" tabindex="0">
+            <div class="border-beam" aria-hidden="true"></div>
+            <div class="art art-memory" aria-hidden="true">
+              <div class="memory-sphere"></div>
+              <div class="memory-line line-one"></div>
+              <div class="memory-line line-two"></div>
+              <div class="memory-line line-three"></div>
+              <span class="art-index">A—01</span>
+            </div>
+            <div class="work-info">
+              <div>
+                <span>生成影像 · 08'42"</span>
+                <h3>记忆没有原件</h3>
+              </div>
+              <button aria-label="查看作品《记忆没有原件》">↗</button>
+            </div>
+          </article>
+
+          <article class="work-card work-card-tall reveal" tabindex="0">
+            <div class="art art-signal" aria-hidden="true">
+              <div class="signal-sun"></div>
+              <div class="signal-wave wave-one"></div>
+              <div class="signal-wave wave-two"></div>
+              <span class="art-index">A—02</span>
+              <span class="vertical-copy">FIELD RECORDING / 2026</span>
+            </div>
+            <div class="work-info">
+              <div>
+                <span>数据声音 · 实时</span>
+                <h3>信号之外</h3>
+              </div>
+              <button aria-label="查看作品《信号之外》">↗</button>
+            </div>
+          </article>
+
+          <article class="work-card work-card-small reveal" tabindex="0">
+            <div class="art art-bloom" aria-hidden="true">
+              <div class="bloom bloom-one"></div>
+              <div class="bloom bloom-two"></div>
+              <div class="bloom bloom-three"></div>
+              <span class="art-index">A—03</span>
+            </div>
+            <div class="work-info">
+              <div>
+                <span>数字雕塑 · 循环</span>
+                <h3>温柔故障</h3>
+              </div>
+              <button aria-label="查看作品《温柔故障》">↗</button>
+            </div>
+          </article>
+
+          <article class="quote-card reveal">
+            <span class="quote-mark">“</span>
+            <blockquote>
+              技术不是未来。<br />
+              它只是我们此刻<br />
+              <em>欲望的形状。</em>
+            </blockquote>
+            <span class="quote-credit">— NOCTURNE 策展笔记 07</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="archive section-pad" id="archive">
+        <div class="archive-top reveal">
+          <div class="section-tag">03 / 档案索引</div>
+          <p>不按年代归档。按感受、温度与信号强度检索。</p>
+        </div>
+        <div class="archive-list">
+          <a class="archive-item reveal" href="#top">
+            <span class="archive-num">001—041</span>
+            <span class="archive-title">机器梦境</span>
+            <span class="archive-meta">影像 / 声音 / 低温</span>
+            <span class="archive-arrow">↗</span>
+          </a>
+          <a class="archive-item reveal" href="#top">
+            <span class="archive-num">042—086</span>
+            <span class="archive-title">合成自然</span>
+            <span class="archive-meta">雕塑 / 算法 / 潮湿</span>
+            <span class="archive-arrow">↗</span>
+          </a>
+          <a class="archive-item reveal" href="#top">
+            <span class="archive-num">087—109</span>
+            <span class="archive-title">身体边界</span>
+            <span class="archive-meta">交互 / 生物 / 高热</span>
+            <span class="archive-arrow">↗</span>
+          </a>
+          <a class="archive-item reveal" href="#top">
+            <span class="archive-num">110—∞</span>
+            <span class="archive-title">尚未命名</span>
+            <span class="archive-meta">未知 / 持续写入</span>
+            <span class="archive-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-grid" aria-hidden="true"></div>
+        <p class="reveal">THE ARCHIVE NEVER SLEEPS</p>
+        <h2 class="reveal">夜晚结束，<br /><span>档案继续。</span></h2>
+        <a class="closing-link reveal" href="#top"><span>回到入口</span><span>↑</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>NOCTURNE</span>
+      </a>
+      <span>© 2026 DIGITAL NIGHT ARCHIVE</span>
+      <span>SHANGHAI / ONLINE</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
